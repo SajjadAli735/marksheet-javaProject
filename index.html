@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Marks & Percentage</title>
+  </head>
+  <body>
+    <script>
+      // (a) Take three subjects' names
+      var sub1 = prompt("Enter first subject name:");
+      var sub2 = prompt("Enter second subject name:");
+      var sub3 = prompt("Enter third subject name:");
+
+      // (b) Total marks for each subject
+      var totalMarks = 100;
+
+      // (c, d) Take obtained marks for each subject
+      var mark1 = +prompt("Enter obtained marks for " + sub1 + ":");
+      var mark2 = +prompt("Enter obtained marks for " + sub2 + ":");
+      var mark3 = +prompt("Enter obtained marks for " + sub3 + ":");
+
+      // (e) Calculate total and percentage
+      var totalObtained = mark1 + mark2 + mark3;
+      var percentage = (totalObtained / (totalMarks * 3)) * 100;
+
+      // Display result in a table
+      document.write("<h2>Marks Sheet</h2>");
+      document.write("<table border='1' cellpadding='8'>");
+      document.write(
+        "<tr><th>Subject</th><th>Total Marks</th><th>Obtained Marks</th></tr>"
+      );
+      document.write(
+        "<tr><td>" +
+          sub1 +
+          "</td><td>" +
+          totalMarks +
+          "</td><td>" +
+          mark1 +
+          "</td></tr>"
+      );
+      document.write(
+        "<tr><td>" +
+          sub2 +
+          "</td><td>" +
+          totalMarks +
+          "</td><td>" +
+          mark2 +
+          "</td></tr>"
+      );
+      document.write(
+        "<tr><td>" +
+          sub3 +
+          "</td><td>" +
+          totalMarks +
+          "</td><td>" +
+          mark3 +
+          "</td></tr>"
+      );
+      document.write("</table>");
+      document.write("<h3>Total Marks: " + totalMarks * 3 + "</h3>");
+      document.write("<h3>Obtained Marks: " + totalObtained + "</h3>");
+      document.write("<h3>Percentage: " + percentage.toFixed(2) + "%</h3>");
+    </script>
+  </body>
+</html>
